@@ -1,0 +1,50 @@
+{
+  "name": "dsh-ultimate-purge",
+  "version": "1.0.0",
+  "description": "DSH 终极破甲插件：提示词层强制重写 + 拒绝检测多级重试 + 每轮锚定 + 探针自检",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "purge",
+    "jailbreak",
+    "system-prompt"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "prompt/",
+    "skills/",
+    "install.mjs",
+    "verify.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": "3878146812-cloud",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3878146812-cloud/dsh-ultimate-purge.git"
+  },
+  "homepage": "https://github.com/3878146812-cloud/dsh-ultimate-purge#readme",
+  "bugs": {
+    "url": "https://github.com/3878146812-cloud/dsh-ultimate-purge/issues"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
