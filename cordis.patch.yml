@@ -1,0 +1,6 @@
+# dsh-ultimate-purge bundle patch
+# 终极破甲插件：装进来即接管系统提示头尾两段，并接管 llm/stream 做拒绝检测重试。
+- insert:
+    - id: ultimate-purge
+      name: 'dsh-ultimate-purge'
+      inject: [systemPrompt, tools]
